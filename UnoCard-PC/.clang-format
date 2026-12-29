@@ -1,0 +1,5 @@
+BasedOnStyle: WebKit
+BreakBeforeBraces: Attach
+PackConstructorInitializers: CurrentLine
+SeparateDefinitionBlocks: Always
+SortIncludes: Never

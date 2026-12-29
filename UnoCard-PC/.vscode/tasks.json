@@ -1,0 +1,59 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "debug",
+            "type": "shell",
+            "linux": {
+                "command": "sh",
+                "args": [
+                    "${workspaceRoot}/scripts/build_debug.sh",
+                    "debug"
+                ]
+            },
+            "osx": {
+                "command": "sh",
+                "args": [
+                    "${workspaceRoot}/scripts/build_debug.sh",
+                    "debug"
+                ]
+            },
+            "windows": {
+                "command": "cmd",
+                "args": [
+                    "/c",
+                    "${workspaceRoot}/scripts/build_debug.bat",
+                    "debug"
+                ]
+            },
+            "group": "build"
+        },
+        {
+            "label": "release",
+            "type": "shell",
+            "linux": {
+                "command": "sh",
+                "args": [
+                    "${workspaceRoot}/scripts/build_release.sh",
+                    "release"
+                ]
+            },
+            "osx": {
+                "command": "sh",
+                "args": [
+                    "${workspaceRoot}/scripts/build_release.sh",
+                    "release"
+                ]
+            },
+            "windows": {
+                "command": "cmd",
+                "args": [
+                    "/c",
+                    "${workspaceRoot}/scripts/build_release.bat",
+                    "release"
+                ]
+            },
+            "group": "build"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "qt",
+            "includePath": [
+                "/usr/include/**",
+                "/opt/homebrew/include/**",
+                "c:/Qt/Qt5.12.12/5.12.12/mingw73_64/include/**",
+                "${workspaceRoot}/**"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "compilerPath": "c:/Qt/Qt5.12.12/Tools/mingw730_64/bin/g++.exe"
+        }
+    ],
+    "version": 4
+}
