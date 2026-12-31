@@ -14,7 +14,7 @@ DESTDIR = $$PWD
 INCLUDEPATH += $$PWD/include
 RC_ICONS = resource/icon_128x128.ico
 QT += core gui multimedia widgets
-VERSION = 4.0.0.26121
+VERSION = 4.0.1.27011
 
 HEADERS += \
     include/AI.hpp \

@@ -12,8 +12,8 @@ android {
         applicationId = "com.github.hikari_toyama.uno"
         minSdk = 24
         targetSdk = 37
-        versionCode = 20261229
-        versionName = "4.0"
+        versionCode = 20270101
+        versionName = "4.0.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

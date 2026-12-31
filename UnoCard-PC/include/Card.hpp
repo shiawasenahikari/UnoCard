@@ -75,7 +75,7 @@ public:
      * Constructor. Provide parameters for a Uno card and create its instance.
      */
     inline Card(QImage image, QImage darkImg, Color color, Content content)
-        : id(isWild() ? 39 + content : 13 * (color - 1) + content)
+        : id(color == NONE ? 39 + content : 13 * (color - 1) + content)
         , name(getName(color, content))
         , color(color)
         , image(image)

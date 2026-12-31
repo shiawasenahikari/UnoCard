@@ -69,7 +69,7 @@ public class Card implements Comparable<Card> {
      * Constructor. Provide parameters for a Uno card and create its instance.
      */
     public Card(Mat image, Mat darkImg, Color color, Content content) {
-        this.id = isWild()
+        this.id = color == NONE
                 ? 39 + content.ordinal()
                 : 13 * (color.ordinal() - 1) + content.ordinal();
         this.name = NAME[id];
